@@ -30,8 +30,8 @@
     "media:check": "node scripts/story-media.mjs --check"
   },
   "dependencies": {
-    "@radix-ui/react-dropdown-menu": "^2.1.6",
-    "@radix-ui/react-select": "^2.1.6"
+    "@radix-ui/react-dropdown-menu": "^2.2.4",
+    "@radix-ui/react-select": "^2.4.4"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.1",

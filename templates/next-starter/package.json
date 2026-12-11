@@ -13,8 +13,8 @@
     "test": "npm run lint:frame12 && npm run typecheck && npm run build"
   },
   "dependencies": {
-    "@radix-ui/react-dropdown-menu": "^2.1.6",
-    "@radix-ui/react-select": "^2.1.6",
+    "@radix-ui/react-dropdown-menu": "^2.2.4",
+    "@radix-ui/react-select": "^2.4.4",
     "next": "^16.4.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
