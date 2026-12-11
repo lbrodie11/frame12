@@ -25,8 +25,8 @@
     "test:ink": "node tests/ink.mjs"
   },
   "dependencies": {
-    "@radix-ui/react-dropdown-menu": "^2.1.6",
-    "@radix-ui/react-select": "^2.1.6"
+    "@radix-ui/react-dropdown-menu": "^2.2.4",
+    "@radix-ui/react-select": "^2.4.4"
   },
   "devDependencies": {
     "react": "18.3.1",
